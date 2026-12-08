@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>time <table></table></title>
+</head>
+<link rel="stylesheet" href="new.css">
+<body>
+    <div class="container">
+  <h1>Weekly Study Timetable</h1>
+  <p class="subtitle">Click any scheduled subject cell to remove it, or use the controls below to update.</p>
+
+  <!-- Add / Update Subject Form -->
+  <div class="controls">
+    <select id="daySelect">
+      <option value="Monday">Monday</option>
+      <option value="Tuesday">Tuesday</option>
+      <option value="Wednesday">Wednesday</option>
+      <option value="Thursday">Thursday</option>
+      <option value="Friday">Friday</option>
+      <option value="Saturday">Saturday</option>
+    </select>
+
+    <select id="timeSelect">
+      <option value="08:00 - 09:00">08:00 - 09:00</option>
+      <option value="09:00 - 10:00">09:00 - 10:00</option>
+      <option value="10:30 - 11:30">10:30 - 11:30</option>
+      <option value="11:30 - 12:30">11:30 - 12:30</option>
+      <option value="14:00 - 15:00">14:00 - 15:00</option>
+      <option value="15:00 - 16:00">15:00 - 16:00</option>
+    </select>
+
+    <select id="subjectSelect">
+      <option value="Maths">Maths</option>
+      <option value="English">English</option>
+      <option value="Physics">Physics</option>
+      <option value="Chemistry">Chemistry</option>
+      <option value="Biology">Biology</option>
+      <option value="Computer">Computer</option>
+      <option value="Science">Science</option>
+      <option value="CRE">CRE</option>
+    </select>
+
+    <button onclick="addSubject()">Assign Subject</button>
+    <button class="reset-btn" onclick="resetDefault()">Reset Default</button>
+    <button class="clear-btn" onclick="clearTimetable()">Clear All</button>
+  </div>
+
+  <!-- Timetable Grid -->
+  <div class="table-wrapper">
+    <table>
+      <thead>
+        <tr>
+          <th>Time</th>
+          <th>Monday</th>
+          <th>Tuesday</th>
+          <th>Wednesday</th>
+          <th>Thursday</th>
+          <th>Friday</th>
+          <th>Saturday</th>
+        </tr>
+      </thead>
+      <tbody id="timetableBody">
+        <!-- Generated via JavaScript -->
+      </tbody>
+    <script src="new.js"></script>
+  </div>
+</div>
+
